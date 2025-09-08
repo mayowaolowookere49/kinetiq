@@ -1,0 +1,52 @@
+.body-bg {
+  background: #0a0a6a;
+  background: radial-gradient(
+    circle,
+    rgba(10, 10, 106, 1) 0%,
+    rgba(0, 0, 0, 1) 100%
+  );
+}
+.nav-head {
+  font-size: 2rem;
+  font-weight: 500;
+}
+.head {
+  font-size: 4.5rem;
+  font-weight: 650;
+}
+.logo-text{
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+.logo-head{
+  font-size: 2rem;
+  font-weight: 600;
+}
+.head-2{
+  font-size: 4rem;
+  font-weight: 600;
+}
+.tube-head{
+  font-size: 3rem;
+  font-weight: 700;
+}
+.work-head{
+  font-size: 2rem;
+  font-weight: 700;
+}
+.trust-text{
+  font-size: 2rem;
+  font-weight: 500;
+}
+.ceo{
+  font-size: 20px;
+  font-weight: 500;
+}
+.footer-text{
+  font-size: 3.5rem;
+  font-weight: 450;
+}
+.footer-head{
+  font-size: 2rem;
+  font-weight: 500;
+}
